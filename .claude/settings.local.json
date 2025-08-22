@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run dev:*)",
+      "Bash(pkill:*)",
+      "Bash(nodenv versions:*)",
+      "Bash(nodenv local:*)",
+      "Bash(node:*)",
+      "Bash(unset NODENV_VERSION)",
+      "Bash(export NODENV_VERSION=\"\")",
+      "Bash(NODENV_VERSION=20.14.0 node --version)",
+      "Bash(~/.nodenv/versions/18.20.0/bin/node --version)",
+      "Bash(curl:*)",
+      "Bash(npx:*)"
+    ],
+    "deny": []
+  }
+}
